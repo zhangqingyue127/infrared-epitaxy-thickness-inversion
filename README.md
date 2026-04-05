@@ -153,11 +153,11 @@ python src/q3_sic_adaptive_correction.py
 
 ## Notes
 
-- This is a **GitHub整理版** rebuilt from your uploaded report and working documents.
-- The repository is suitable for:
-  - contest project display
-  - research/portfolio archiving
-  - graduate-application supporting materials
+This repository is a reconstructed GitHub project based on the uploaded report and supporting documents.
+It is intended for:
+- mathematical modeling contest project showcase
+- research and portfolio archiving
+- supporting materials for graduate applications
 
 ## License
 
